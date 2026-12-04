@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050608">
+  <title>AETHRON AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">A</span><span>AETHRON</span></div>
+      <button class="new-chat" id="newChat">＋ <span>New conversation</span></button>
+      <div class="side-label">YOUR SPACE</div>
+      <button class="nav-item active" data-view="voice">◉ <span>Voice assistant</span></button>
+      <button class="nav-item" data-view="text">▤ <span>Text chat</span></button>
+      <button class="nav-item" data-view="history">◷ <span>Chat history</span></button>
+      <div class="history-list" id="historyList"></div>
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-view="settings">⚙ <span>Settings</span></button>
+        <div class="profile"><div class="avatar">A</div><div><b>Akram</b><small>Personal assistant</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="top-title"><span class="status-dot"></span><span id="topTitle">Voice assistant</span></div>
+        <button class="icon-button" id="themeQuick" title="Toggle theme">◐</button>
+      </header>
+
+      <section class="view active" id="voiceView">
+        <div class="voice-content">
+          <div class="eyebrow">YOUR PERSONAL AI</div>
+          <h1>Hello, Akram<span class="accent">.</span></h1>
+          <p class="subheading" id="voiceStatus">I'm here. What would you like to talk about?</p>
+          <div class="orb-stage" id="orbStage">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="wave wave-one"></div><div class="wave wave-two"></div><div class="wave wave-three"></div>
+            <div class="orb"><div class="orb-core"><span> A </span></div></div>
+          </div>
+          <div class="voice-caption" id="voiceCaption">Tap the microphone and start talking</div>
+          <div class="voice-controls">
+            <button class="round-control secondary" id="muteBtn" title="Mute/unmute">⌁</button>
+            <button class="mic-button" id="micBtn" aria-label="Start voice chat"><span id="micIcon">🎙</span></button>
+            <button class="round-control secondary" id="stopBtn" title="Stop speaking">■</button>
+          </div>
+          <div class="hint">VOICE MODE <span>•</span> SPEAK NATURALLY</div>
+        </div>
+      </section>
+
+      <section class="view" id="textView">
+        <div class="chat-heading"><div class="eyebrow">AETHRON CONVERSATION</div><h1>Text chat<span class="accent">.</span></h1><p class="subheading">Write a message to start a conversation.</p></div>
+        <div class="messages" id="messages"><div class="welcome-message">Your conversation will appear here.</div></div>
+        <form class="composer" id="chatForm"><input id="chatInput" autocomplete="off" placeholder="Message AETHRON..." aria-label="Message"><button type="submit">Send ↗</button></form>
+      </section>
+
+      <section class="view" id="historyView">
+        <div class="page-content"><div class="eyebrow">YOUR SPACE</div><h1>Chat history<span class="accent">.</span></h1><p class="subheading">Your conversations saved on this browser.</p><div id="historyPage" class="history-cards"></div></div>
+      </section>
+
+      <section class="view" id="settingsView">
+        <div class="page-content"><div class="eyebrow">PREFERENCES</div><h1>Settings<span class="accent">.</span></h1><p class="subheading">Make AETHRON feel like yours.</p>
+          <div class="settings-group">
+            <h3>Appearance</h3>
+            <div class="setting-row"><div><b>Dark appearance</b><small>Switch between black and white themes</small></div><label class="switch"><input type="checkbox" id="themeToggle" checked><span></span></label></div>
+          </div>
+          <div class="settings-group">
+            <h3>Voice</h3>
+            <div class="setting-row"><div><b>Spoken language</b><small>Used for speech recognition where supported</small></div><select id="language"><option value="en-US">English</option><option value="ta-LK">Tamil (Sri Lanka)</option><option value="ta-IN">Tamil (India)</option><option value="si-LK">Sinhala</option></select></div>
+            <div class="setting-row"><div><b>Speech speed</b><small>Browser voice playback speed</small></div><select id="speed"><option value="0.9">Slow</option><option value="1" selected>Normal</option><option value="1.15">Fast</option></select></div>
+            <div class="setting-row"><div><b>Browser voice</b><small>Choose an available voice on this device</small></div><select id="voiceSelect"><option value="">Default voice</option></select></div>
+            <p class="note">Your own cloned voice is not active in this starter. It needs a separate voice-cloning provider, your consented voice recordings, and a secure server connection.</p>
+          </div>
+          <div class="settings-group">
+            <h3>Privacy & data</h3>
+            <div class="setting-row"><div><b>Clear chat history</b><small>Remove conversations saved in this browser</small></div><button class="danger-button" id="clearHistory">Clear history</button></div>
+          </div>
+          <div class="settings-group">
+            <h3>About</h3><p class="note">AETHRON AI website starter · Voice interface prototype</p>
+          </div>
+        </div>
+      </section>
+      <footer class="footer">AETHRON AI <span>·</span> YOUR INTELLIGENCE, YOUR WORLD</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
